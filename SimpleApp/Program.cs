@@ -31,3 +31,5 @@ Console.WriteLine("Remarks: " + remarks);
 
 Console.WriteLine("Press any key to exit...");
 Console.ReadKey();
+
+Console.WriteLine("Thank you for using the system!");
